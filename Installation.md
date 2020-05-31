@@ -19,7 +19,10 @@ tar xfv phoneinfoga.tar.gz
 # You can install it globally
 mv ./phoneinfoga /usr/bin/phoneinfoga
 ```
-# Third and final step config the transforms
+# Third step
+``` git clone https://github.com/megadose/phoneinfoga-maltego.git```
+
+# Fourd and final step config the transforms
 ![](https://raw.githubusercontent.com/megadose/phoneinfoga-maltego/master/installation-image/1.png)
 ### Click New Local Transforms
 ![](https://raw.githubusercontent.com/megadose/phoneinfoga-maltego/master/installation-image/2.png)

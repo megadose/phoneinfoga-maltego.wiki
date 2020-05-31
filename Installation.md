@@ -20,11 +20,11 @@ mv ./phoneinfoga /usr/bin/phoneinfoga
 ```
 # Third and final steep config the transforms
 ![](https://raw.githubusercontent.com/megadose/phoneinfoga-maltego/master/installation-image/1.png)
-###Click New Local Transforms
+### Click New Local Transforms
 ![](https://raw.githubusercontent.com/megadose/phoneinfoga-maltego/master/installation-image/2.png)
-###Click To Next
+### Click To Next
 ![](https://raw.githubusercontent.com/megadose/phoneinfoga-maltego/master/installation-image/3.png)
-###Click To Finish
+### Click To Finish
 ## Enjoy
 ![](https://github.com/megadose/phoneinfoga-maltego/raw/master/demo.gif)
 

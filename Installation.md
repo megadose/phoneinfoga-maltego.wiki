@@ -1,12 +1,12 @@
 ## 💡 Prerequisite
 [Python 3](https://www.python.org/downloads/)
 
-# First Steep 
+# First step 
 In ubuntu/debian ```apt-get install psmisc```
 
 Red hat/fedore ```yum install psmisc```
 
-# Second Steep [install phoneinfoga](https://sundowndev.github.io/PhoneInfoga/install/)
+# Second step [install phoneinfoga](https://sundowndev.github.io/PhoneInfoga/install/)
 ```# Download the archive
 curl -L "https://github.com/sundowndev/phoneinfoga/releases/download/v2.0.8/phoneinfoga_$(uname -s)_$(uname -m).tar.gz" -o phoneinfoga.tar.gz
 
@@ -19,7 +19,7 @@ tar xfv phoneinfoga.tar.gz
 # You can install it globally
 mv ./phoneinfoga /usr/bin/phoneinfoga
 ```
-# Third and final steep config the transforms
+# Third and final step config the transforms
 ![](https://raw.githubusercontent.com/megadose/phoneinfoga-maltego/master/installation-image/1.png)
 ### Click New Local Transforms
 ![](https://raw.githubusercontent.com/megadose/phoneinfoga-maltego/master/installation-image/2.png)

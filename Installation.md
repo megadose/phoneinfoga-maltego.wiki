@@ -4,7 +4,7 @@
 # First step 
 In ubuntu/debian ```apt-get install psmisc```
 
-Red hat/fedore ```yum install psmisc```
+Red hat/fedora ```yum install psmisc```
 
 # Second step [install phoneinfoga](https://sundowndev.github.io/PhoneInfoga/install/)
 ```# Download the archive
